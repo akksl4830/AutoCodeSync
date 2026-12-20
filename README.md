@@ -1,13 +1,13 @@
 <div align="center">
 
-<img width="1024" height="1024" alt="image_27461474" src="https://github.com/user-attachments/assets/13bf9da4-661e-4809-baf0-f152eed0c7cd" />
+<!-- ПЕРЕТАЩИ СЮДА КАРТИНКУ-ИКОНКУ ВМЕСТО ЭТОЙ СТРОЧКИ -->
 
 # ⚡ AutoCodeSync Studio
 
 **Минималистичная утилита для Windows, которая избавляет от ручного создания файлов и копипасты при работе с кодом.**  
 Скопировал код в браузере — он мгновенно оказался в нужной папке проекта.
 
-[![Скачать установщик](https://shields.io)](https://github.com)](https://github.com/akksl4830/AutoCodeSync/releases)
+[![Скачать установщик](https://shields.io)]([https://github.com](https://github.com/akksl4830/AutoCodeSync/releases))
 
 </div>
 
