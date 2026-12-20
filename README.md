@@ -7,7 +7,7 @@
 **Минималистичная утилита для Windows, которая избавляет от ручного создания файлов и копипасты при работе с кодом.**  
 Скопировал код в браузере — он мгновенно оказался в нужной папке проекта.
 
-[![Скачать установщик](https://shields.io)]([https://github.com](https://github.com/akksl4830/AutoCodeSync/releases))
+[![Скачать установщик](https://shields.io)][https://github.com](https://github.com/akksl4830/AutoCodeSync/releases)
 
 </div>
 
