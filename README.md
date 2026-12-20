@@ -7,7 +7,10 @@
 **Минималистичная утилита для Windows, которая избавляет от ручного создания файлов и копипасты при работе с кодом.**  
 Скопировал код в браузере — он мгновенно оказался в нужной папке проекта.
 
-[![Скачать установщик](https://shields.io)](https://github.com)
+<a href="releases/download/v1.0/AutoCodeSync_Setup.exe">
+  <b>⬇️ Скачать AutoCodeSync_Setup.exe (v1.0 для Windows)</b>
+</a>
+
 
 </div>
 
